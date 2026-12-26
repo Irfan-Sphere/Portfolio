@@ -1,4 +1,4 @@
-# Your Name — Portfolio
+# Muhammad Irfan — Portfolio
 
 A responsive, dependency-free portfolio website built with plain HTML, CSS, and JavaScript. It is ready to publish from GitHub to Vercel; no build command or package installation is required.
 
