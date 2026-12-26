@@ -1,0 +1,15 @@
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor settings
+.vscode/*
+!.vscode/extensions.json
+
+# Local environment files
+.env
+.env.*
+
+# Local-only portfolio image instructions
+/pic_guide/
