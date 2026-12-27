@@ -13,7 +13,7 @@ Search for `Your Name`, `hello@example.com`, and the example project names to fi
 
 ## Portfolio images
 
-Put your images in `pics/` (for example, `pics/profile.jpg` and `pics/projects/goodwell.jpg`). Keep filenames lowercase and use paths relative to the project root in HTML. The `pic_guide/` folder contains personal instructions for adding images; it is excluded from Git so it will not be pushed to GitHub or deployed.
+Put your images in `pics/` (for example, `pics/profile.jpeg` and `pics/projects/goodwell.jpg`). The hero's 15-image tech and abstract gallery is stored locally in `pics/hero-gallery/`; its images are listed in `pics/hero-gallery/SOURCES.md`. Keep filenames lowercase and use paths relative to the project root in HTML. The `pic_guide/` folder contains personal instructions for adding images; it is excluded from Git so it will not be pushed to GitHub or deployed.
 
 ## Run locally
 
