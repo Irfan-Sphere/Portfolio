@@ -17,7 +17,7 @@ Put your images in `pics/` (for example, `pics/profile.jpeg` and `pics/projects/
 
 ## Run locally
 
-Open `index.html` in a browser. For a local web server, use the VS Code Live Server extension or run:
+Open `index.html` in a browser. Use the ceiling-mounted pull cord in the top-left corner to switch between light and dark themes. For a local web server, use the VS Code Live Server extension or run:
 
 ```bash
 npx serve .
